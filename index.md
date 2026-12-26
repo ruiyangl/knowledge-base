@@ -57,3 +57,4 @@ Home page for the knowledge base. Everything lives in one of the topic areas bel
 ## Programming in the AI age
 
 - [Verification design](ai-programming/verification-design.md)
+- [Pydantic study](ai-programming/pydentic-study.md) — so far: notes on uv and Makefile.

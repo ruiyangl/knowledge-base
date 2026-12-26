@@ -1,7 +1,8 @@
 # Verification Design
 
 ## Resources
-[Agentic Verification (Addy Osmani)](https://addyo.substack.com/p/agentic-verification)
+- [Agentic Verification (Addy Osmani)](https://addyo.substack.com/p/agentic-verification)
+- https://hypothesis.readthedocs.io/en/latest/
 
 
 ## Osmani Notes
@@ -13,6 +14,7 @@
 ### E2E test
 
 ### Property-tests
+- you write tests which should pass for all inputs in whatever range you describe, and let Hypothesis randomly choose which of those inputs to check
 - Tools 
   - fast-check for JS/TS
   - Hypothesis for Python
