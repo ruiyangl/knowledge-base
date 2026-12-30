@@ -58,3 +58,7 @@ Home page for the knowledge base. Everything lives in one of the topic areas bel
 
 - [Verification design](ai-programming/verification-design.md)
 - [Pydantic study](ai-programming/pydentic-study.md) — so far: notes on uv and Makefile.
+
+## 📚 Reading
+
+- [Reading List and Reflections](reading/reading-list.md) — what I read each day and my take on it.
