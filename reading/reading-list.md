@@ -16,6 +16,20 @@ And since building features and prototyping are so fast, you can experiment with
 
 The real moat is now in 1. model and 2. compute. That's it. Any moat from features, customers and so on will melt.
 
+It is recognized, though, that this might not scale to a large user base. This method seems best for building something for personal use.
+
+The author thinks tickets are not useful since the build is so quick now. I still think tickets have their place in putting down ideas for agents to asynchronously pick up.
+
+Very interesting point about backwards compatibility:
+
+> I don’t want anybody’s database to break. But I don’t mind changes that you have to sort out in your own config, because I assume AI agents mostly do that for you anyway.
+
+Moving forward, we don't need people to read the patch notes anymore, agents can figure it out. So make good choices and let the user's agents do the work on their own. Interestingly, though, this will even phase out the developers even faster.
+
+You also want to make the code as simple and human-understandable as possible, because now the engineer is the bottleneck. No complex process, less inheritance, low complexity (where the Python complexity module comes in), keep the abstraction to a minimum. This helps with testing as well. Agents can now run fast verifications.
+
+What is scarce now is probably ideas and knowing what to do next. That is business, not engineering.
+
 ## 2026-12-30
 
 ### [Giving Coding Agents Their Own GitHub Identity](https://www.alexghr.me/blog/coding-agent-identity) — alexghr.me
