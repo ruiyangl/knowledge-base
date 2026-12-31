@@ -2,6 +2,16 @@
 
 What I read and what I took from it, newest first.
 
+## 2026-12-30
+
+### [Giving Coding Agents Their Own GitHub Identity](https://www.alexghr.me/blog/coding-agent-identity) — alexghr.me
+
+This seems like a fun setup, where your bot is a separate contributor so that you and your agents can truly collaborate as a team. The developer set the agents up with their own GitHub account and SSH key, so teammates can see who pushed a branch or opened a PR.
+
+Currently, my agents push and use GitHub with the same account as mine, which is okay but definitely gets confusing in time. This could be a valid addition in the future.
+
+Interesting, I should check out the author's harness setup here: https://github.com/alexghr/pact
+
 ## 2026-12-29
 
 ### [I have 10 computers at home and I'm still short on compute](https://www.nijho.lt/post/home-compute/) — Bas Nijholt
