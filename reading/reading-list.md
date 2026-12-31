@@ -2,6 +2,20 @@
 
 What I read and what I took from it, newest first.
 
+## 2026-12-31
+
+### [Descartes on Solo Vibing a Massive Project](https://www.nijho.lt/post/descartes-on-solo-vibing/) — Bas Nijholt
+
+This is super interesting. Now you can basically start your own software company, and you don't even need a plan! Bas Nijholt spent 18 months building MindRoom, a chat app for people and AI agents, mostly alone and without a roadmap. He uses it almost every hour he is on his computer or phone, so whatever he is struggling with becomes the next thing to fix:
+
+> I do it the other way around. I use the thing, something bugs me, I fix it, and the fix shows me the next thing. After thousands of those steps, I’ve ended up somewhere I couldn’t have planned.
+
+This works because you don't have to align the teams. I mean, now the team is the agents, and you can steer them and move them however you want, and there will be no complaints. You can experiment and cut out a whole experiment with no problem. Time to be nimble!
+
+And since building features and prototyping is so fast, you can experiment with any feature and ship it to customers as a live experiment. A typical fix takes Nijholt about 15 minutes of his own time, not counting the waiting.
+
+The real moat is now in 1. model and 2. compute, that's it. Any moat from features, customers and so on will melt.
+
 ## 2026-12-30
 
 ### [Giving Coding Agents Their Own GitHub Identity](https://www.alexghr.me/blog/coding-agent-identity) — alexghr.me
