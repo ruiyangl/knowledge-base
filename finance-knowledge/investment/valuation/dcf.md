@@ -192,6 +192,30 @@ corporate value = present value of free cash flows for the forecasting period + 
 
 Shareholder value = corporate value + nonoperating assets minus debt
 
+## ROIC and the value driver formula
+
+McKinsey's value driver formula is the whole DCF squeezed into one line, for a company that grows at g forever and earns ROIC (return on invested capital) on every new dollar it invests:
+
+$$
+Value = \frac{NOPAT_{next\ year} × (1 - \frac{g}{ROIC})}{r - g}
+$$
+
+To grow at g the company must reinvest g / ROIC of its NOPAT, so the top line is just FCF = NOPAT - Total investment from step 1, and the formula is a growing perpetuity of FCF. It splits into two parts: NOPAT / r, the existing business if it only stands still, plus the value of reinvestment, which is positive only when ROIC is above r (the cost of capital). When ROIC = r the growth term cancels and what is left is NOPAT / r, which is exactly the Perpetuity Method above. Growth at a return equal to the cost of capital adds nothing.
+
+The formula only works when g is below r, because it assumes the growth and the edge last forever. A growth stock grows faster than r, but only for a while, so the DCF handles it in two stages: the explicit forecast period is the years in which ROIC stays above r (steps 2 to 5), and the continuing value assumes new investment earns only r after that (step 6). ROIC is already inside the DCF without being named: operating profit margin × (1 − cash tax rate) / (the two incremental investment rates) is roughly the return on each new dollar. Check it against the company's real ROIC to see if a forecast is too rosy.
+
+<details markdown="1">
+<summary> Example </summary>
+
+NOPAT 100, r 8%, ROIC 16%, g 4%
+
+- Reinvestment = 4% / 16% = 25% of NOPAT, so FCF = 75
+- Value = 75 / (0.08 − 0.04) = 1,875
+- Existing business = 100 / 0.08 = 1,250, so growth adds 625
+- With ROIC = 8% instead: FCF = 50, value = 50 / 0.04 = 1,250. Growth adds nothing.
+
+</details>
+
 
 
 # Reverse DCF

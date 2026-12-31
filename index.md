@@ -54,10 +54,18 @@ Home page for the knowledge base. Everything lives in one of the topic areas bel
 
 - [System](trading-system/system.md) — checklist framework for evaluating a stock: macro → sector → company → leadership → business model → timing.
 
-## Programming in the AI age
+## Programming
+
+### Python
+
+- [Concurrency](programming/python/concurrency.md) — asyncio coroutines and events.
+
+### Programming in the AI age
 
 - [Verification design](ai-programming/verification-design.md)
 - [Pydantic study](ai-programming/pydentic-study.md) — so far: notes on uv and Makefile.
+- [Agents](ai-programming/agents.md)
+  - [Worktree](ai-programming/agents/worktree.md)
 
 ## 📚 Reading
 
