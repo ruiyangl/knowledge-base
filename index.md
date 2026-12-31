@@ -64,8 +64,6 @@ Home page for the knowledge base. Everything lives in one of the topic areas bel
 
 - [Verification design](ai-programming/verification-design.md)
 - [Pydantic study](ai-programming/pydentic-study.md) — so far: notes on uv and Makefile.
-- [Agents](ai-programming/agents.md)
-  - [Worktree](ai-programming/agents/worktree.md)
 
 ## 📚 Reading
 
